@@ -1,10 +1,64 @@
 {
   "schemaVersion": 1,
   "playlistId": "PLXVlyzeh2wiG8LTGsbsH7KegGRlX-qFuf",
-  "generatedAt": "2026-11-09T18:05:01Z",
-  "videoCount": 229,
-  "contentHash": "a6dce882606e1f47",
+  "generatedAt": "2026-12-18T14:23:18Z",
+  "videoCount": 231,
+  "contentHash": "ff79377e959070a3",
   "items": [
+    {
+      "snippet": {
+        "publishedAt": "2026-12-18T13:57:16Z",
+        "title": "AurorEye UNIT 15 NEAR PLUMAS, MB 2026-12-05T02-48-05",
+        "description": "AurorEye UNIT 15 NEAR PLUMAS, MB 2026-12-05T02-48-05",
+        "resourceId": {
+          "videoId": "c1VxQsVyxR4"
+        },
+        "thumbnails": {
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/c1VxQsVyxR4/maxresdefault.jpg"
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/c1VxQsVyxR4/sddefault.jpg"
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/c1VxQsVyxR4/hqdefault.jpg"
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/c1VxQsVyxR4/mqdefault.jpg"
+          },
+          "default": {
+            "url": "https://i.ytimg.com/vi/c1VxQsVyxR4/default.jpg"
+          }
+        }
+      }
+    },
+    {
+      "snippet": {
+        "publishedAt": "2026-12-18T13:34:54Z",
+        "title": "AurorEye UNIT 15 NEAR PLUMAS, MB 2026-12-14T05-16-42",
+        "description": "AurorEye UNIT 15 NEAR PLUMAS, MB 2026-12-14T05-16-42",
+        "resourceId": {
+          "videoId": "5NyI3krejD0"
+        },
+        "thumbnails": {
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/5NyI3krejD0/maxresdefault.jpg"
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/5NyI3krejD0/sddefault.jpg"
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/5NyI3krejD0/hqdefault.jpg"
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/5NyI3krejD0/mqdefault.jpg"
+          },
+          "default": {
+            "url": "https://i.ytimg.com/vi/5NyI3krejD0/default.jpg"
+          }
+        }
+      }
+    },
     {
       "snippet": {
         "publishedAt": "2026-11-09T17:53:21Z",
