@@ -1,15 +1,42 @@
 {
   "schemaVersion": 1,
   "playlistId": "PLXVlyzeh2wiG8LTGsbsH7KegGRlX-qFuf",
-  "generatedAt": "2026-12-18T14:23:18Z",
-  "videoCount": 231,
-  "contentHash": "ff79377e959070a3",
+  "generatedAt": "2026-12-18T15:44:02Z",
+  "videoCount": 232,
+  "contentHash": "46188e27aa2e5255",
   "items": [
+    {
+      "snippet": {
+        "publishedAt": "2026-12-18T15:28:15Z",
+        "title": "AurorEye UNIT 14 NEAR PLUMAS, MB 2026-12-04T03-41-43",
+        "description": "AurorEye UNIT 14 NEAR PLUMAS, MB 2026-12-04T03-41-43",
+        "resourceId": {
+          "videoId": "C29dhkYjBDQ"
+        },
+        "thumbnails": {
+          "maxres": {
+            "url": "https://i.ytimg.com/vi/C29dhkYjBDQ/maxresdefault.jpg"
+          },
+          "standard": {
+            "url": "https://i.ytimg.com/vi/C29dhkYjBDQ/sddefault.jpg"
+          },
+          "high": {
+            "url": "https://i.ytimg.com/vi/C29dhkYjBDQ/hqdefault.jpg"
+          },
+          "medium": {
+            "url": "https://i.ytimg.com/vi/C29dhkYjBDQ/mqdefault.jpg"
+          },
+          "default": {
+            "url": "https://i.ytimg.com/vi/C29dhkYjBDQ/default.jpg"
+          }
+        }
+      }
+    },
     {
       "snippet": {
         "publishedAt": "2026-12-18T13:57:16Z",
         "title": "AurorEye UNIT 15 NEAR PLUMAS, MB 2026-12-05T02-48-05",
-        "description": "AurorEye UNIT 15 NEAR PLUMAS, MB 2026-12-05T02-48-05",
+        "description": "AurorEye UNIT 15 NEAR PLUMAS, MB 2026-12-05T02-48-05\nred, green aurora northern horizon",
         "resourceId": {
           "videoId": "c1VxQsVyxR4"
         },
